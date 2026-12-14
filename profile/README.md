@@ -9,6 +9,7 @@
 <br>
 
 ### Our Minecraft Mods:
+- **[The Spice Road](https://github.com/the-drunken-cod/The-Spice-Road):** Adds rare spices that enhance existing foods with a new buff mechanic, applied via a roguelite minigame. Encourages local production and specialized trade.
 - **[Create: Strict Links](https://github.com/the-drunken-cod/Create-Strict-Links):** Makes the Create Mod Redstone Links respect data components (NBT) for finer frequency control and even password-protected frequencies.
 - **[Create: Nerfed Drills](https://github.com/the-drunken-cod/Create-Nerfed-Drills):** Nerfs Mechanical Drills on Contraptions so mining doesn't become trivial with Create installed.
 - **[Symbols'n'Signs](https://github.com/the-drunken-cod/Symbols-n-Signs):** Adds meaningful symbol items and road signs and ways to display them. Also great for making Create Redstone Link frequencies more self-explanatory.
